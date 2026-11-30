@@ -253,11 +253,11 @@ export function FocusApp() {
           </div>
         </section>
 
-        <div className="mx-auto grid max-w-[90rem] gap-5 px-5 pb-24 md:grid-cols-12 md:px-10">
-          <div className="md:col-span-7">
+        <div className="mx-auto grid max-w-[90rem] grid-cols-1 gap-5 px-5 pb-24 md:grid-cols-12 md:px-10">
+          <div className="min-w-0 md:col-span-7">
             <FocusTasks tasks={state.tasks} activeTaskId={state.activeTaskId} />
           </div>
-          <div className="flex flex-col gap-5 md:col-span-5">
+          <div className="flex min-w-0 flex-col gap-5 md:col-span-5">
             <FocusSettings durations={state.durations} status={state.status} mode={state.mode} />
             <FocusHistory history={state.history} />
           </div>
